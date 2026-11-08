@@ -17,5 +17,8 @@
   url: https://mastodon.social/@AFEGaming
   icon: fab fa-mastodon
 - title: Pixelfed
-  url: https://pixelfed.social/i/web/profile/721400960633596366
+  url: https://pixelfed.social/AFE
+  icon: fas fa-camera
+- title: Pixelfed
+  url: https://pixelfed.social/AFEGaming
   icon: fas fa-camera
