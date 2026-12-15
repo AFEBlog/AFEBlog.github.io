@@ -25,7 +25,7 @@
   display: flex;
   padding: var(--spacer);
   background: center / cover;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 footer {
@@ -45,6 +45,8 @@ footer {
     position: fixed;
     top: 0;
     bottom: 0;
+    height: 100vh;
+    overflow-y: auto;
   }
 
   .home-header {

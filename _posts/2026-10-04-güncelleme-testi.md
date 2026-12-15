@@ -1,16 +1,18 @@
 ---
 layout: post
-title: Deneme
+title: Jekyll Callout Güncellemesi
 date: 2026-10-04 15:51:00 +0300
 tags:
-  - tag
+  - jekyll
+  - güncelleme
+  - callout
 math: true
 toc: true
 ---
 
 # Callout Test
 
-Bu sayfa Jekyll callout sistemini test etmek için hazırlanmıştır.
+Bu yazı Jekyll callout sistemini test etmek için hazırlanmıştır.
 
 ---
 

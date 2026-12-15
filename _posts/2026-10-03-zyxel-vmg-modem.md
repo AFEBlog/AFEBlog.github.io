@@ -4,10 +4,11 @@ title: "Zyxel VMG Seri Modemlerde Donanım ve Yazılım Analizi: UART, Config İ
 date: 2026-10-03 10:46:00 +0300
 tags:
   - zyxel
-  - reverse-engineering
+  - tersine-mühendislik
   - uart
-  - embedded-security
-  - networking
+  - gömülü-sistemler
+  - ağ-güvenliği
+  - donanım
 math: true
 toc: true
 ---
@@ -262,7 +263,7 @@ Zyxel Modem (192.168.1.1)
    └── TCP 445 → Samba (smbd)
 ```
 
-Windows PowerShellüzerinden bağlantı testi doğrulandı:
+Windows PowerShell üzerinden bağlantı testi doğrulandı:
 ```powershell
 Test-NetConnection 192.168.1.1 -Port 22
 # TcpTestSucceeded : True

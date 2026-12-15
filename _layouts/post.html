@@ -35,6 +35,18 @@ layout: default
     {% include reading-time.html %}
   </div>
 
+  {% if page.toc %}
+  <details class="mobile-toc">
+    <summary class="mobile-toc-title">
+      <span><i class="fas fa-list-ul" aria-hidden="true"></i> İçindekiler</span>
+      <span class="mobile-toc-chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+    </summary>
+    <nav class="toc-nav">
+      {% include toc.html html=content h_min=2 h_max=3 skipNoIDs=true class="toc" %}
+    </nav>
+  </details>
+  {% endif %}
+
   {{ content }}
 
   {% if page.tags %}
@@ -48,7 +60,7 @@ layout: default
 
 {% if site.related_posts != empty %}
 <aside class="related">
-  <h2>Related posts</h2>
+  <h2>İlgili Yazılar</h2>
   <ul class="related-posts">
     {% for post in site.related_posts limit:3 %}
       <li>

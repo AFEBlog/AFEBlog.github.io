@@ -1,9 +1,15 @@
+- type: home
+  title: Ana Sayfa
+  url: /
 - type: dates
-  title: Dates
+  title: Tarihler
   url: /dates/
 #- type: categories
-#  title: Categories
+#  title: Kategoriler
 #  url: /categories/
 - type: tags
-  title: Tags
+  title: Etiketler
   url: /tags/
+- type: about
+  title: Hakkında
+  url: /hakkinda/

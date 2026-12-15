@@ -2,6 +2,11 @@
 //
 // Styles for the home header.
 
+.home-header {
+  white-space: normal;
+  max-width: 100%;
+}
+
 .home-header-bar {
   width: 100%;
   height: 100%;
@@ -12,6 +17,12 @@
 }
 
 .home-header-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+  white-space: normal;
+
   a {
     border-bottom: 1px solid rgba(0, 0, 0, 0);
 
@@ -25,5 +36,35 @@
 
   .current-item {
     border-bottom-color: var(--link-color);
+  }
+}
+
+.home-header-rss-item {
+  margin-left: auto;
+}
+
+.home-header-rss {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  color: inherit;
+  border-bottom: 1px solid rgba(0, 0, 0, 0);
+
+  &:hover,
+  &:focus {
+    color: var(--link-color);
+    background-color: inherit;
+    border-bottom-color: var(--link-color);
+  }
+}
+
+@media (max-width: $sm-width) {
+  .home-header-rss-item {
+    margin-right: 0;
+  }
+
+  .home-header .pure-menu-link {
+    padding: 0.4em 0.55em;
+    font-size: 0.9em;
   }
 }

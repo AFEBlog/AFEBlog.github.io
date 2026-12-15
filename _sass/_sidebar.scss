@@ -14,7 +14,9 @@
 }
 
 .avatar-image {
-  width: 30%;
+  width: 35%;
+  min-width: 72px;
+  max-width: 120px;
   height: auto;
   border-radius: 50%;
   display: block;
@@ -71,7 +73,7 @@
   margin-top: var(--spacer-2);
   font-size: 150%;
   white-space: normal;
-  line-height: .5;
+  line-height: 1.5;
 }
 
 .social-icon {
@@ -83,8 +85,66 @@
   }
 }
 
+@media (min-width: $md-width) and (max-width: $lg-width) {
+  .avatar-image {
+    width: 45%;
+    min-width: 72px;
+    max-width: 96px;
+  }
+
+  .social {
+    font-size: 120%;
+  }
+
+  .social-icon {
+    padding: 0.5rem 0.6rem;
+  }
+}
+
 @media (max-width: $md-width) {
   .avatar-image {
-    width: 15%;
+    width: 24%;
+    min-width: 72px;
+    max-width: 100px;
+  }
+
+  .social {
+    font-size: 125%;
+  }
+
+  .social-icon {
+    padding: 0.45rem 0.6rem;
+  }
+}
+
+@media (max-height: 450px) {
+  .avatar-image {
+    width: 60px;
+  }
+
+  .masthead-title {
+    font-size: 1.5rem;
+  }
+
+  .masthead-tagline {
+    font-size: 1rem;
+  }
+
+  .navigation-list {
+    margin-top: 0.5rem;
+  }
+
+  .navigation-item {
+    display: inline-block;
+    margin: 0 0.5rem 0.25rem;
+  }
+
+  .social {
+    margin-top: 0.5rem;
+    font-size: 120%;
+  }
+
+  .social-icon {
+    padding: 0.4rem 0.5rem;
   }
 }

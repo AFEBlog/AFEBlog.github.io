@@ -28,12 +28,13 @@ exclude:
   - not-pure-poole.gemspec
 
 # Optimize Jekyl SEO Tag
-logo: logo.png
+logo: avatar.png
 social:
   name: AFE
   links:
     - https://github.com/AFEGaming
-google_site_verification: xxxxx
+# Google Search Console doğrulaması kök dizindeki google4d5cef8bffbea691.html dosyası ile yapılmaktadır.
+# google_site_verification:
 lang: tr
 
 sass:
@@ -50,7 +51,7 @@ sass:
 
 # Specify the author for blog posts
 author:
-  name: AFE
+  name: Ahmet
   url: https://github.com/AFEGaming
   email: gjawamaz@anonaddy.me
 

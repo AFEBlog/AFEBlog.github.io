@@ -58,4 +58,4 @@
 {%- assign rt_minutes = rt_words | times: 1.0 | divided_by: rt_wpm | ceil -%}
 {%- if rt_minutes < 1 -%}{%- assign rt_minutes = 1 -%}{%- endif -%}
 
-<span class="reading-time" title="{{ rt_words }} kelime · {{ rt_wpm }} kelime/dk">{{ rt_minutes }} dk okuma</span>
+<span class="reading-time" title="{{ rt_words }} kelime · {{ rt_wpm }} kelime/dk">yaklaşık {{ rt_minutes }} dakika okuma</span>

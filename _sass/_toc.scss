@@ -105,3 +105,56 @@
     padding-right: .5em;
   }
 }
+
+// Mobile / Tablet collapsible ToC
+.mobile-toc {
+  display: block;
+  margin-bottom: var(--spacer-2);
+  border: 1px solid var(--border-color);
+  border-radius: 0.3em;
+  background-color: var(--body-bg);
+
+  .toc-nav {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    border-radius: 0 0 0.3em 0.3em;
+    max-height: 45vh;
+  }
+}
+
+.mobile-toc-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0.85rem;
+  font-family: var(--body-font);
+  font-size: 0.95em;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+  color: var(--body-color);
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.mobile-toc-chevron {
+  transition: transform 0.2s ease;
+}
+
+.mobile-toc[open] .mobile-toc-chevron {
+  transform: rotate(180deg);
+}
+
+@media (min-width: $lg-width) {
+  .mobile-toc {
+    display: none;
+  }
+}
+
+@media (max-width: $lg-width) {
+  .mobile-toc {
+    display: block;
+  }
+}

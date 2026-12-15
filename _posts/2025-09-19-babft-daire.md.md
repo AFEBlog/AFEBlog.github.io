@@ -3,9 +3,10 @@ layout: post
 title: Build a Boat for Treasure'da Daire Yapma Rehberi
 date: 2025-09-19 19:35:00 +0300
 tags:
-  - Roblox
-  - Build-a-Boat-for-Treasure
-  - daire
+  - roblox
+  - build-a-boat-for-treasure
+  - rehber
+  - matematik
 math: true
 toc: true
 ---
@@ -20,7 +21,7 @@ $$
 \text{offset} = \frac{2 - (D \cdot \tan(180 / \text{smoothness}))}{2}
 $$
 
-![Daire Hesaplama](https://afegaming.github.io/DaireHesapl%C4%B1y%C4%B1c%C4%B1/diameter.png)
+![Daire Hesaplama](https://afegaming.github.io/DaireHesapliyici/diameter.png)
 
 - `D`: Dairenin çapı  
 - `smoothness`: Dairenin kaç blokla çizileceği  
@@ -39,7 +40,7 @@ sonuç = (2 - (çap * tan(180 / smoothness))) / 2
 
 ## Online Hesaplama
 
-Formüllerle uğraşmak istemiyorsanız, [online hesaplama aracım](https://afegaming.github.io/DaireHesapl%C4%B1y%C4%B1c%C4%B1/) ile hızlıca daire ölçülerinizi belirleyebilirsiniz.
+Formüllerle uğraşmak istemiyorsanız, [online hesaplama aracım](https://afegaming.github.io/DaireHesapliyici) ile hızlıca daire ölçülerinizi belirleyebilirsiniz.
 
 ## Uygulama
 
